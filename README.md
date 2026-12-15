@@ -104,7 +104,10 @@ Web applications, automation tools, creative coding, and whatever interesting id
   <img src="https://user-images.githubusercontent.com/14861253/184704096-90fff60c-f729-4c00-b83e-23232533f5fb.png" width="260" alt="Certificate 4"/>
   <img src="https://user-images.githubusercontent.com/14861253/192123679-6b6ff96e-21de-49b3-ac8f-ae19dbe8f258.png" width="260" alt="Certificate 5"/>
   <img src="https://user-images.githubusercontent.com/14861253/197454364-771b0dea-0691-489e-b02b-1469372f9d7c.png" width="260" alt="Certificate 6"/>
-</p>
+ <img  src="https://github.com/user-attachments/assets/83327032-5eba-451b-9a9e-fe4c97beeb57" alt="Certificate 7" width="260" />
+ <img alt="Quality_assurance_v2" src="https://github.com/user-attachments/assets/8f647106-afae-487d-8ef1-184a53e7bf7b"  width="260" />
+
+ </p>
 
 </details>
 
