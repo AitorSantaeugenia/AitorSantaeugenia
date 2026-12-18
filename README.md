@@ -34,6 +34,17 @@ I build web applications, interactive experiences, and occasionally games. I enj
 
 📫 **Get in touch:** [Email me](mailto:aitorsantaeugenia@gmail.com) · [Open an issue](https://github.com/AitorSantaeugenia/AitorSantaeugenia/issues/new)
 
+## ☕ Support My Work
+
+If you enjoy my projects or find them useful, consider buying me a coffee!
+
+Your support helps me maintain and develop new projects.
+Every contribution, no matter how small, makes a difference. ❤️
+
+<a href="https://buymeacoffee.com/wrongdevdkn">
+  <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="30" alt="Buy Me a Coffee">
+</a>
+
 ---
 
 ## 🛠️ Tech Stack
