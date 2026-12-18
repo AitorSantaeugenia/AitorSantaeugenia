@@ -36,14 +36,15 @@ I build web applications, interactive experiences, and occasionally games. I enj
 
 ## ☕ Support My Work
 
-If you enjoy my projects or find them useful, consider buying me a coffee!
+If you enjoy my projects or find them useful, consider supporting my work!
 
-Your support helps me maintain and develop new projects.
+Your support helps me maintain existing projects, develop new features,
+and continue creating applications, tools, and games.
+
 Every contribution, no matter how small, makes a difference. ❤️
 
-<a href="https://buymeacoffee.com/wrongdevdkn">
-  <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="30" alt="Buy Me a Coffee">
-</a>
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=flat&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/wrongdevdkn)
+[![PayPal](https://img.shields.io/badge/PayPal-00457C?style=flat&logo=paypal&logoColor=white)](https://paypal.me/wrongdevdarkstein)
 
 ---
 
