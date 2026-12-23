@@ -45,6 +45,7 @@ Every contribution, no matter how small, makes a difference. ❤️
 
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=flat&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/wrongdevdkn)
 [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=flat&logo=paypal&logoColor=white)](https://paypal.me/wrongdevdarkstein)
+[![GoFundMe](https://img.shields.io/badge/GoFundMe-008C45?style=flat&logo=gofundme&logoColor=white)](https://gofund.me/32b944eca)
 
 ---
 
